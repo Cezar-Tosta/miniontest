@@ -208,7 +208,7 @@ WHAT_WE_LEARNED.md     product feedback for OpenMinion
 - Remaining false positives come from model arithmetic and assumptions about undocumented cases; the oracle catches
   them in the benchmark, but MinionTest itself still reports them.
 - ~90k tokens per run: about 7 LLM calls per `Agent.run`, most of it SDK context (F7, F11).
-- Tested on Windows 11. Paths are portable, but Linux and macOS were not exercised.
+- Live runs were made on Windows 11. CI runs the offline unit tests on Ubuntu and Windows; macOS was not exercised.
 
 ## Dependencies and license
 
