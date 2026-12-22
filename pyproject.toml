@@ -5,7 +5,7 @@ description = "Spec-first test-writing agent on the OpenMinion 0.1 Python SDK (C
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "openminion==0.1.25",
+    "openminion==0.1.27",
     "pytest==9.2.0",
 ]
 

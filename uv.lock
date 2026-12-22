@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
@@ -84,7 +84,7 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -460,13 +460,13 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "openminion", specifier = "==0.1.25" },
+    { name = "openminion", specifier = "==0.1.27" },
     { name = "pytest", specifier = "==9.2.0" },
 ]
 
 [[package]]
 name = "openminion"
-version = "0.1.25"
+version = "0.1.27"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiosqlite" },
@@ -486,9 +486,9 @@ dependencies = [
     { name = "typer" },
     { name = "tzdata" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/c6/12377ead6d498e07e7f072127fc3fad1ead3f07c2ce058f86ed828978490/openminion-0.1.25.tar.gz", hash = "sha256:ca9727fe1742d03d81e18a544e493d72c132293e5ce1bab421325a5f1fe24e12", size = 3731321, upload-time = "2026-12-03T04:48:39.167Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/98/f4/8c5c74fc091a0f7d4552b9cfe360aed4207ce4eaf84c2d6edfcba9bfff09/openminion-0.1.27.tar.gz", hash = "sha256:25dd74e90dfd53ef3fc47033be4e91c48ec9f3dcc7400b4ae514cfd747061e83", size = 3736000, upload-time = "2026-12-15T09:23:21.269Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/fb/87877fceeb6fbba08a300906efe0a23e3270ca125adeeb6a45e5422cafea/openminion-0.1.25-py3-none-any.whl", hash = "sha256:f3afb96cb733505a3a85a8ca1c4bdecf283fd9b33d91e6c21a02fed1ddea21ce", size = 4939497, upload-time = "2026-12-03T04:48:37.218Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/d3/bb9b38b4e1f8181cfe6f73d6488a7dfe8cf1e3677027a5480df6db25249f/openminion-0.1.27-py3-none-any.whl", hash = "sha256:801da1b7e78a13567b96212af613e6bae7441a049cee6b501a29601c1dffc1d2", size = 4943469, upload-time = "2026-12-15T09:23:19.499Z" },
 ]
 
 [[package]]
